@@ -5,21 +5,21 @@
 class ClaudeStatusline < Formula
   desc "Configurable status line for Claude Code"
   homepage "https://github.com/felipeelias/claude-statusline"
-  version "0.11.1"
+  version "0.12.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/felipeelias/claude-statusline/releases/download/v0.11.1/claude-statusline_0.11.1_darwin_amd64.tar.gz"
-      sha256 "5074952f1e3d7d6e29a435e0b05a8710137ea73a10f03e9007ac12fc8713eda9"
+      url "https://github.com/felipeelias/claude-statusline/releases/download/v0.12.0/claude-statusline_0.12.0_darwin_amd64.tar.gz"
+      sha256 "7fee21c94a0749c1653c9e94afee01a6ded670d663c1fce7f2dece8d7ee547ab"
 
       define_method(:install) do
         bin.install "claude-statusline"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/felipeelias/claude-statusline/releases/download/v0.11.1/claude-statusline_0.11.1_darwin_arm64.tar.gz"
-      sha256 "ab4b6e7ca66de99b7db17269c4278a0262a5f68401352ad4b691a30b4f25fa36"
+      url "https://github.com/felipeelias/claude-statusline/releases/download/v0.12.0/claude-statusline_0.12.0_darwin_arm64.tar.gz"
+      sha256 "f2df5b6c502f93e036488a7b814e1030e87acd2dca0cea00f48c77d93b18af3b"
 
       define_method(:install) do
         bin.install "claude-statusline"
@@ -29,15 +29,15 @@ class ClaudeStatusline < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/felipeelias/claude-statusline/releases/download/v0.11.1/claude-statusline_0.11.1_linux_amd64.tar.gz"
-      sha256 "359299877e37c72aa4454473d37b63e1ffe91b2cb55fb7497e9222ac0f54da08"
+      url "https://github.com/felipeelias/claude-statusline/releases/download/v0.12.0/claude-statusline_0.12.0_linux_amd64.tar.gz"
+      sha256 "87445bd7efa1eb0f4829bd67deb280498829082e93f9a5f55e88b42132528d3b"
       define_method(:install) do
         bin.install "claude-statusline"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/felipeelias/claude-statusline/releases/download/v0.11.1/claude-statusline_0.11.1_linux_arm64.tar.gz"
-      sha256 "2d8b1280c77e3dd909e8d8fe29a5cb59f0d529538606067b8075a422d0de37ba"
+      url "https://github.com/felipeelias/claude-statusline/releases/download/v0.12.0/claude-statusline_0.12.0_linux_arm64.tar.gz"
+      sha256 "f797e97fe25f85922784cc2f4c52978d1f6f4208262d03554d97fb0e049c1b6d"
       define_method(:install) do
         bin.install "claude-statusline"
       end
